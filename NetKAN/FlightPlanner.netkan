@@ -1,0 +1,47 @@
+{
+  "name": "Flight Planner",
+  "author": "belpyro",
+  "abstract": "Plan ascent profiles, orbital insertion, payloads, stages and satellite phasing in the VAB.",
+  "description": "Plan ascent profiles, orbital insertion, payloads, stages and satellite phasing in the VAB. Tested with KSP 1.12.5. Requires MechJeb2-dev 2.16.0.0-2128 from the optional MechJeb2-dev CKAN repository (https://ksp.sarbian.com/ckan/MechJeb2-ci.tar.gz); the current stable MechJeb release is not supported.",
+  "identifier": "FlightPlanner",
+  "license": "MIT",
+  "tags": [
+    "plugin",
+    "editor",
+    "information"
+  ],
+  "ksp_version": "1.12.5",
+  "spec_version": "v1.26",
+  "ksp_version_strict": true,
+  "release_status": "stable",
+  "resources": {
+    "homepage": "https://github.com/belpyro/FlightPlanner",
+    "repository": "https://github.com/belpyro/FlightPlanner",
+    "bugtracker": "https://github.com/belpyro/FlightPlanner/issues"
+  },
+  "install": [
+    {
+      "file": "GameData/FlightPlanner",
+      "install_to": "GameData"
+    }
+  ],
+  "depends": [
+    {
+      "name": "MechJeb2-dev",
+      "version": "2.16.0.0-2128"
+    }
+  ],
+  "suggests": [
+    {
+      "name": "RealFuels"
+    },
+    {
+      "name": "RP-1"
+    }
+  ],
+  "$kref": "#/ckan/github/belpyro/FlightPlanner/asset_match/^FlightPlanner-[0-9]+\\.[0-9]+\\.[0-9]+\\.zip$",
+  "$vref": "#/ckan/ksp-avc",
+  "x_netkan_github": {
+    "prereleases": false
+  }
+}
